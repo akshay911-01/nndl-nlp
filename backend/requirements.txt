@@ -1,0 +1,11 @@
+ fastapi
+uvicorn
+openai
+faiss-cpu
+redis
+transformers
+pytesseract
+Pillow
+python-dotenv
+git+https://github.com/openai/whisper.git
+coqui-tts
